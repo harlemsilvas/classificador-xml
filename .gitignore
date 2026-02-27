@@ -1,0 +1,101 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/*.log
+logs/*.pid
+*.log
+
+# Environment variables
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+data/*.sqlite
+
+# Storage (XMLs e arquivos temporários)
+backend/storage/nfe/*/
+backend/storage/temp/
+backend/storage/uploads/
+
+# Certificados privados (não versionar certificados reais)
+certs/*.pfx
+certs/*.p12
+certs/*_privado.pem
+
+# Node.js / Frontend
+node_modules/
+frontend/dist/
+frontend/.cache/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Coverage e testes
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Migrations geradas
+**/migrations/versions/*.py
+!**/migrations/versions/__init__.py
+
+# OS specific
+Thumbs.db
+.DS_Store
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Scripts de teste temporários
+test_*.sh
+debug_*.py
+temp_*.py
+export-modulo/
+*.xml
+xml
