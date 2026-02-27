@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<procEventoNFe xmlns="http://www.portalfiscal.inf.br/nfe">
+    <evento>
+        <infEvento>
+            <chNFe>12345678000123550010000012341234567890</chNFe>
+            <dhEvento>2025-10-06T18:00:00-03:00</dhEvento>
+            <tpEvento>110111</tpEvento>
+            <xEvento>Cancelamento</xEvento>
+        </infEvento>
+    </evento>
+</procEventoNFe>

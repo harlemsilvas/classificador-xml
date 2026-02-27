@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<procInutNFe xmlns="http://www.portalfiscal.inf.br/nfe">
+    <inutNFe>
+        <infInut>
+            <CNPJ>12345678000123</CNPJ>
+            <ano>25</ano>
+            <serie>001</serie>
+            <nNFIni>000001000</nNFIni>
+            <nNFFin>000001010</nNFFin>
+            <xJust>Erro na sequência de numeração</xJust>
+        </infInut>
+    </inutNFe>
+</procInutNFe>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cteProc xmlns="http://www.portalfiscal.inf.br/cte">
+    <CTe>
+        <infCte>
+            <emit>
+                <CNPJ>11223344000155</CNPJ>
+                <xNome>Transportadora ABC LTDA</xNome>
+            </emit>
+            <rem>
+                <CNPJ>55667788000199</CNPJ>
+                <xNome>Remetente XYZ LTDA</xNome>
+            </rem>
+            <vPrest>
+                <vTPrest>350.00</vTPrest>
+            </vPrest>
+            <ide>
+                <dhEmi>2025-10-06T16:45:00-03:00</dhEmi>
+                <nCT>000000567</nCT>
+            </ide>
+        </infCte>
+    </CTe>
+</cteProc>
